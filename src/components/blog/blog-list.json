@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_blog_blog_lists",
+  "info": {
+    "displayName": "blog list"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text",
+      "required": false
+    },
+    "desc": {
+      "type": "blocks"
+    }
+  },
+  "config": {}
+}
